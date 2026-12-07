@@ -1,8 +1,0 @@
-{
-  "profiles": {
-    "FileSystemWatcherSample": {
-      "commandName": "Project",
-      "commandLineArgs": "C:\\test"
-    }
-  }
-}

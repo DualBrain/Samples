@@ -1,11 +1,10 @@
 # QBasic
 
-Microsoft QBasic (or more specifically Microsoft QuickBasic and it's baby brother) is a direct precursor to modern VB.
+These samples have moved to the [Examples](https://github.com/DualBrain/Examples) repository, where they are updated
+for .NET 10 and the current QB.Compatibility NuGet package:
 
-There were several examples that shipped with MS-DOS 5.0 (along with QBasic 1.0) and this section serves to pay honor to those by migrating them to .NET with minimal structural changes in an effort to respect the original material.
+- [Gorilla](https://github.com/DualBrain/Examples/tree/main/quickvb/games/Gorilla)
+- [Nibbles](https://github.com/DualBrain/Examples/tree/main/quickvb/games/Nibbles)
+- [RemLine](https://github.com/DualBrain/Examples/tree/main/quickvb/tools/RemLine)
 
-- Gorilla
-- Nibbles
-- RemLine
-
-NOTE: These projects leverage the QB.Compatibility library that can be found seperately in my repos.
+Each folder here keeps a README that points to its new home. The old code is in this repository's history.

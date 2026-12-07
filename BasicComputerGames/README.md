@@ -16,6 +16,10 @@ Please join us over on our [Discord server](https://discord.gg/Y8EH5fF6WG) for a
 
 ## The games!
 
-01 - ACEY-DUCEY
-02 - AMAZING
-30 - CUBE
+These conversions have moved to the [Examples](https://github.com/DualBrain/Examples) repository, updated for .NET 10:
+
+- 01 - [ACEY-DUCEY](https://github.com/DualBrain/Examples/tree/main/console/classics/AceyDucey)
+- 02 - [AMAZING](https://github.com/DualBrain/Examples/tree/main/console/classics/Amazing)
+- 30 - [CUBE](https://github.com/DualBrain/Examples/tree/main/console/classics/Cube)
+
+Each folder here keeps a README that points to its new home. The old code is in this repository's history.
